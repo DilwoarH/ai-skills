@@ -1,12 +1,13 @@
 # AI Skills
 
-Skills for Claude (Claude Code, Claude apps and the Agent SDK). Each folder holds one skill: a `SKILL.md` plus any reference files it uses.
+Skills for Claude (Claude Code, Claude apps and the Agent SDK), and in some cases other AI coding tools. Each folder holds one skill: a `SKILL.md` plus any reference files it uses.
 
 ## Skills
 
 | Skill | What it does |
 |---|---|
 | [design-ideas](design-ideas/SKILL.md) | Finds design inspiration on Dribbble, Behance, Awwwards and real shipped apps, checks Apple HIG, Material and WCAG, then compares the options and recommends one with concrete specs. |
+| [plan-d](plan-d/SKILL.md) | Triggers whenever the AI makes a plan. Writes it in a fixed OpenSpec-style format (What, Why, Background, Requirements with scenarios, Design, Tasks, Verification) and saves it to `.specs/YYYY-MM-DD-name.md`. |
 
 ## Install
 
@@ -18,3 +19,22 @@ cp -r ai-skills/design-ideas ~/.claude/skills/
 ```
 
 Or put it in a project's `.claude/skills/` folder to scope it to that project.
+
+### plan-d in Cursor, Windsurf, Copilot and other tools
+
+`plan-d` ships an installer that writes the same rules in each tool's own format, generated from `SKILL.md`:
+
+```bash
+ai-skills/plan-d/install.sh path/to/your-project            # every tool
+ai-skills/plan-d/install.sh path/to/your-project cursor agents
+```
+
+| Tool | File written |
+|---|---|
+| Claude Code | `.claude/skills/plan-d/` |
+| Cursor | `.cursor/rules/plan-d.mdc` (agent-requested rule) |
+| Windsurf | `.windsurf/rules/plan-d.md` (model-decision rule) |
+| GitHub Copilot | `.github/instructions/plan-d.instructions.md` |
+| Codex, Zed, Amp, Jules and other `AGENTS.md` readers | a marked section in `AGENTS.md` |
+
+Re-run it after editing `SKILL.md` or `template.md`. It replaces its own files and its `AGENTS.md` section, and leaves the rest of `AGENTS.md` alone.
