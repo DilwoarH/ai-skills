@@ -42,6 +42,20 @@ The system SHALL <testable statement>.
 - Risks and trade-offs:
 - Files affected:
 
+## Diagrams
+
+<!-- Mermaid for architecture, flows, sequences, states and data models. For a UI wireframe, use a ```text block
+drawn with + - | [ ] characters instead. Say "None" if a diagram would not help. -->
+
+### <diagram name>
+
+<one line: what this shows>
+
+```mermaid
+flowchart LR
+  A[<component>] --> B[<component>]
+```
+
 ## Tasks
 
 ### 1. <group>

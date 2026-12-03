@@ -52,14 +52,46 @@ Start from [template.md](template.md). See [example.md](example.md) for a filled
    more `#### Scenario: <name>` blocks written as GIVEN / WHEN / THEN.
 7. `## Design` - the approach, key decisions (with the alternatives rejected and why), risks and trade-offs, and the
    files affected. Reuse existing code where possible and give its paths.
-8. `## Tasks` - an ordered checklist, `- [ ] 1.1 ...`, grouped under numbered headings. Each task is small and verifiable.
-9. `## Verification` - the exact commands or manual steps that prove each requirement.
-10. `## Open questions` - anything unresolved, or "None".
+8. `## Diagrams` - pictures of the design, or "None" when a diagram would not help (for example a one-flag change).
+   Give each diagram a `### <name>` heading and a one-line caption saying what it shows. See [Diagrams](#diagrams).
+9. `## Tasks` - an ordered checklist, `- [ ] 1.1 ...`, grouped under numbered headings. Each task is small and verifiable.
+10. `## Verification` - the exact commands or manual steps that prove each requirement.
+11. `## Open questions` - anything unresolved, or "None".
+
+## Diagrams
+
+Draw diagrams as Mermaid fenced code blocks (```` ```mermaid ````). They are plain text, so they diff and review well,
+and they render on GitHub, GitLab, VS Code and most Markdown viewers. Pick the kind that fits:
+
+- `flowchart` - components and architecture, request or data flow
+- `sequenceDiagram` - interactions over time between services or actors
+- `stateDiagram-v2` - lifecycles and state machines
+- `erDiagram` - data model changes
+
+Keep each diagram small (about 15 nodes at most). Show only what changes or matters, and mark new or changed parts.
+
+**UI wireframes** (a screen, page, dialog or component layout) are the exception. Draw them with plain text characters
+in a ```` ```text ```` block, not Mermaid, so they show what the UI will look like in any viewer or terminal.
+Show buttons as `[ Save ]`, inputs as `[__________]`, checkboxes as `[x]`, radio buttons as `( )` and dropdowns as
+`[ Option v ]`, and label each region:
+
+```text
++------------------------------------------+
+| Settings                             [x] |
++------------------------------------------+
+| Name     [______________________]        |
+| Theme    [ Dark          v ]             |
+| [x] Email me updates                     |
+|                                          |
+|                   [ Cancel ]  [ Save ]   |
++------------------------------------------+
+```
 
 ## Before you finish
 
 - [ ] Starts with What, Why, Background, in that order
-- [ ] All ten sections present, in order, with the exact headings
+- [ ] All eleven sections present, in order, with the exact headings
+- [ ] Diagrams are Mermaid blocks (UI wireframes drawn with text characters), or "None"
 - [ ] Every Requirement has a Scenario, a Task and a Verification step
 - [ ] Saved as `.specs/YYYY-MM-DD-short-name.md` using today's date
 - [ ] Shown to the user for approval before implementation

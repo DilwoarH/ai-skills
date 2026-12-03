@@ -64,6 +64,20 @@ The CLI MUST list the version flag in `notes --help`.
 - Risks and trade-offs: none significant; argparse prints and exits before any other command runs.
 - Files affected: `src/notes/cli.py`, `tests/test_cli.py`, `README.md`.
 
+## Diagrams
+
+### Version flag path
+
+argparse handles the flag and exits before any command runs. The new part is the `-V/--version` argument.
+
+```mermaid
+flowchart LR
+  U["notes -V / --version"] --> P["argparse<br/>action='version' (new)"]
+  P --> O["prints 'notes 1.4.0'"]
+  O --> X[exit 0]
+  U2["notes &lt;command&gt;"] --> P2[argparse] --> C[command runs as before]
+```
+
 ## Tasks
 
 ### 1. Implement
