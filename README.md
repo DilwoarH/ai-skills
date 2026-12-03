@@ -12,6 +12,19 @@ Skills for Claude (Claude Code, Claude apps and the Agent SDK), and in some case
 
 ## Install
 
+Install with the [`skills` CLI](https://vercel.com/docs/agent-resources/skills). It works with Claude Code, Cursor, Codex, OpenCode and many other agents:
+
+```bash
+npx skills add DilwoarH/ai-skills                      # pick skills and agents interactively
+npx skills add DilwoarH/ai-skills --skill plan-d       # one skill
+npx skills add DilwoarH/ai-skills --list               # see what's available
+npx skills add DilwoarH/ai-skills --skill '*' -g -y    # every skill, globally, no prompts
+```
+
+Add `-a claude-code` (or `-a cursor`, `-a codex` and so on) to choose the agent.
+
+### Manual install
+
 Copy a skill folder into your skills directory:
 
 ```bash
