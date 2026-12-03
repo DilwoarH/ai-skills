@@ -25,6 +25,15 @@ answer.
 - What do people do today to solve it? What is bad about that solution?
 - What happens if nobody builds this?
 
+#### Similar products
+
+Ask these after Problem and Users are confirmed. See "Challenge with similar products" in SKILL.md.
+
+- <Product> already does <similar thing>. What does it not do for you?
+- Did you try <product>? What happened?
+- What in <product> do you want to keep? What do you want to avoid?
+- If <product> added <the missing feature>, would you still build this?
+
 ### 2. Users
 
 - Who will use it? Are there different types of user (for example: customer, staff, administrator)?

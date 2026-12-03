@@ -71,6 +71,27 @@ An area is **Assumed** when the user told you to decide, or said "I do not know"
 - If your tool has a question tool (for example `AskUserQuestion` in Claude Code), use it. If not, write the
   questions as a numbered list so the user can answer by number.
 
+### Challenge with similar products
+
+When you can, find products that already solve the same problem, and ask the user about them.
+This helps the user find what makes their idea different, or find that a product they can buy or use is sufficient.
+
+1. Do this after the Problem and Users areas are **Confirmed**. Then you know what to compare.
+2. Find 2 to 3 similar products. If you have web search, use it. If not, use products that you know, and say that
+   this is general knowledge. Do not invent a product or a feature.
+3. Ask about them in one round, as one of the round's questions. Be curious, not negative. For example:
+   "Calendly and Doodle already let people choose a time. What do they not do for you?"
+   or "Is there something in <product> that you want to keep, or that you want to avoid?"
+4. Ask about similar products one time, or two times when a new product becomes important. Do not ask again if the
+   user explains the difference. Do not use the challenge to change the dream.
+5. Record the answers:
+   - The difference that the user gives goes in the Proposed solution and the Decisions sections.
+   - Each similar product goes in Alternatives considered, with the reason that the user did not select it.
+   - If the user decides that an existing product is sufficient, that is a good result. Tell them so, and offer to
+     write the proposal for that product.
+
+If no similar product exists, tell the user. This is useful to the readers of the proposal too.
+
 ### When to stop
 
 Stop the interview when all of these are true:
@@ -97,7 +118,8 @@ do not have to learn a new approach.
 2. **In the domain**: industry standards and platform guidelines, for example WCAG 2.2 for accessibility,
    GDPR or other privacy law for personal data, OWASP for security, Apple HIG or Material Design for apps,
    PCI DSS for payments.
-3. **In common products**: how well-known products solve the same problem.
+3. **In common products**: how well-known products solve the same problem. Start from the similar products of the
+   interview. Find the patterns that users of those products expect.
 
 If you have web search, use it and cite the source. If not, mark the item as general knowledge.
 Read [references/conventions.md](references/conventions.md) for the document conventions that the proposal uses.
@@ -172,6 +194,8 @@ The proposal is ready to propose only when:
 - [ ] Each convention that the proposal does not follow has a reason.
 - [ ] Each assumption has a risk if it is incorrect, and the user agreed to it.
 - [ ] "Do nothing" is one of the Alternatives considered.
+- [ ] Each similar product from the interview is in Alternatives considered, with a reason. Or the proposal says
+      that there is no similar product.
 - [ ] Open questions is "None", or each question has an owner and a date.
 - [ ] The STE check passed.
 - [ ] The user reviewed the document and agreed that it is ready.
@@ -180,6 +204,8 @@ The proposal is ready to propose only when:
 
 - **The dream belongs to the user.** Do not change the idea into a different idea. If you think a different approach
   is better, say so, give the reason and let the user decide. Record the decision.
+- **Challenge gently.** Ask how the idea is different from similar products, to make the idea stronger. Do not
+  argue against the idea.
 - **Ask, do not guess.** A question costs less than a proposal that is incorrect.
 - **Conventions first.** Follow the convention unless there is a reason not to. Write the reason.
 - **Show the reason.** A reader must be able to see why each decision was made, without the conversation.

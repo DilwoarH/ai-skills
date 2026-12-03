@@ -124,6 +124,7 @@ Scenario: <name>
 | Alternative | Advantages | Disadvantages | Why we did not select it |
 |---|---|---|---|
 | Do nothing | <...> | <...> | <...> |
+| Use <similar product> | <...> | <...> | <...> |
 
 ## 14. Cost, effort and timeline
 
