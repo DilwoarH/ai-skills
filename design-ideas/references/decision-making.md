@@ -48,27 +48,42 @@ Run each direction through these quickly. Flag failures.
 - Build cost and complexity
 - Scales to edge cases: long text, empty, loading, error, many items, localisation (RTL, German word length)
 
-## 3. Convention vs. distinctiveness
+## 3. Service Standard check
+The GDS Service Standard and government design principles (links in `guidelines.md`) test whether a direction serves the user's whole need, not only whether the screen looks right. Ask of each direction:
+
+- **Users and their needs** (SS 1, DP 1): which user need does this meet? Is there evidence for it, or only an assumption?
+- **Whole problem** (SS 2, 3): does it fit the steps before and after, and other channels (email, phone, paper, other apps)? A clean screen that breaks the journey loses.
+- **Simple to use** (SS 4, DP 4): does the user carry the complexity, or does the product? "One thing per page" for forms and decisions.
+- **Everyone can use it** (SS 5, DP 6): low digital skills, assistive tech, poor connection, old devices, stress or time pressure.
+- **Do less** (DP 2): can a common component or pattern do the job instead of a custom one? (SS 13)
+- **Consistent, not uniform** (DP 9): reuse patterns where the need is the same; depart only where the need is different.
+- **Privacy and trust** (SS 9): does it ask for only the data it needs, and explain why?
+- **Measure success** (SS 10, DP 3): what metric would show it works (completion rate, time to complete, errors, support contacts)? A direction with no way to measure it is a weaker bet.
+- **Iterate** (SS 8, DP 5): can you ship the simplest version and learn, or does it need to be right first time?
+
+Use these as criteria in the table in §1, or as a pass/fail filter before scoring. Cite the point number (e.g. "Service Standard point 5") so the reasoning can be checked.
+
+## 4. Convention vs. distinctiveness
 Ask: *is this a place where users need to understand instantly, or a place where we want to be remembered?*
 - Navigation, forms, settings, checkout → follow conventions.
 - Hero sections, onboarding, empty states, celebrations, brand moments → room for distinctiveness.
 
-## 4. Weigh the evidence
+## 5. Weigh the evidence
 Rank evidence for each claim:
 1. User research or analytics (NN/g, Baymard, the user's own data)
-2. Platform guidance (HIG, Material)
+2. Platform guidance and service standards (HIG, Material, GDS Service Standard, GOV.UK Design System)
 3. Widely shipped patterns in successful products
 4. Concept shots on Dribbble/Behance
 5. Personal taste
 
 When sources conflict, the higher one usually wins. Say so explicitly.
 
-## 5. Make the call
+## 6. Make the call
 - Recommend **one** direction. Hedging across all options isn't helpful.
 - State the **flip condition**: the situation where you'd choose differently.
 - Suggest the **cheapest test**: a paper sketch, a 5-user hallway test, an A/B test, or a clickable prototype, depending on risk.
 
-## 6. Turn it into specs
+## 7. Turn it into specs
 A recommendation should end with enough detail to start work:
 - Layout and grid (columns, margins, breakpoints)
 - Type scale (sizes, weights, line heights) and font choices

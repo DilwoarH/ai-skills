@@ -58,6 +58,7 @@ Read `references/guidelines.md` for the list. Pull the parts relevant to the dec
 
 - **Platform**: Apple HIG for Apple platforms, Material 3 for Android, Fluent for Windows, platform conventions for web.
 - **Design systems with good pattern docs**: IBM Carbon, Atlassian, Shopify Polaris, GOV.UK, Salesforce Lightning — useful precedent even off-platform.
+- **Service and design standards**: the GDS Service Standard and government design principles. Use them for any product, not only public-sector ones: they test whether a direction meets the whole user need, works for everyone and can be measured.
 - **Accessibility**: WCAG 2.2 (contrast, target size, focus, motion), plus platform accessibility guidance.
 - **Research**: Nielsen Norman Group and Baymard for evidence on usability and e-commerce patterns.
 
@@ -76,6 +77,7 @@ Read `references/decision-making.md` for frameworks. Then:
    - The user's goal and audience (from Step 1)
    - Platform guidance and conventions (Step 3)
    - Core principles: hierarchy, consistency, affordance, feedback, accessibility, cognitive load
+   - The Service Standard check in `references/decision-making.md` (user need, whole problem, simple, for everyone, measurable)
    - Practical cost: build effort, fit with existing design system, maintenance
 3. **Recommend one** direction and say why. Be decisive; mention when another option would win instead ("pick B if you expect more than 5 sections").
 4. **Make it concrete**: specific layout, spacing, type scale, colour roles, states, motion — enough to start building or sketching.
