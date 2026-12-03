@@ -30,6 +30,7 @@ Also find the conventions of the solution's domain in Phase 3. Some common examp
 | Payments | PCI DSS. Use a payment provider so that the solution does not keep card data. |
 | Sign-in | OAuth 2.0 and OpenID Connect. Use an identity provider in place of a custom password system. |
 | Mobile apps | Apple Human Interface Guidelines, Material Design |
+| Common functions | Use an existing platform, not a custom build. See [reuse.md](reuse.md). |
 | Public sector (UK) | GOV.UK Service Standard (https://www.gov.uk/service-manual/service-standard), Government design principles (https://www.gov.uk/guidance/government-design-principles) and GOV.UK Design System |
 | User-facing services (all sectors) | GOV.UK Service Standard and Government design principles. Use them to test each decision: start with user needs, solve the whole problem, make it simple, make it for everyone, and measure success. |
 | APIs | OpenAPI, REST or GraphQL conventions, semantic versioning |

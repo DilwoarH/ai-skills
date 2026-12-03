@@ -120,6 +120,10 @@ do not have to learn a new approach.
    PCI DSS for payments.
 3. **In common products**: how well-known products solve the same problem. Start from the similar products of the
    interview. Find the patterns that users of those products expect.
+4. **In platforms that you can reuse**: for each common function (payments, sign-in, email, text messages, forms,
+   address lookup), find a platform that already does it. For UK government, use the government platforms, for
+   example GOV.UK Pay, GOV.UK Notify and GOV.UK One Login. For other projects, use a product, for example Stripe
+   for payments. Read [references/reuse.md](references/reuse.md). Tell the user what each platform saves.
 
 If you have web search, use it and cite the source. If not, mark the item as general knowledge.
 Read [references/conventions.md](references/conventions.md) for the document conventions that the proposal uses.
@@ -196,6 +200,7 @@ The proposal is ready to propose only when:
 - [ ] "Do nothing" is one of the Alternatives considered.
 - [ ] Each similar product from the interview is in Alternatives considered, with a reason. Or the proposal says
       that there is no similar product.
+- [ ] Each common function uses an existing platform, or the Decisions section gives the reason to build it.
 - [ ] Open questions is "None", or each question has an owner and a date.
 - [ ] The STE check passed.
 - [ ] The user reviewed the document and agreed that it is ready.
@@ -206,6 +211,8 @@ The proposal is ready to propose only when:
   is better, say so, give the reason and let the user decide. Record the decision.
 - **Challenge gently.** Ask how the idea is different from similar products, to make the idea stronger. Do not
   argue against the idea.
+- **Reuse before you build.** Use an existing platform for a common function, for example GOV.UK Pay or Stripe for
+  payments. Build a new one only when there is a reason, and write the reason.
 - **Ask, do not guess.** A question costs less than a proposal that is incorrect.
 - **Conventions first.** Follow the convention unless there is a reason not to. Write the reason.
 - **Show the reason.** A reader must be able to see why each decision was made, without the conversation.

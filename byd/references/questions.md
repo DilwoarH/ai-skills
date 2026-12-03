@@ -79,6 +79,10 @@ Ask these after Problem and Users are confirmed. See "Challenge with similar pro
 - Does it connect to other systems, for example calendars, payment, sign-in, email or a company database?
 - Does it replace an existing tool? Must data move from that tool?
 - Is there an existing system, design system or brand that it must fit?
+- Does your organisation already use a platform for payments, sign-in or email? (For UK government, recommend
+  GOV.UK Pay, GOV.UK Notify and GOV.UK One Login. For other projects, recommend a product such as Stripe.
+  See [reuse.md](reuse.md).)
+- Is there an approved vendor list that the solution must use?
 
 ### 9. Quality needs
 
