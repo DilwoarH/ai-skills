@@ -10,6 +10,7 @@ Skills for Claude (Claude Code, Claude apps and the Agent SDK), and in some case
 | [byd](byd/SKILL.md) | Build Your Dreams. Interviews you about an idea until every part is clear, then writes a ready-to-propose specification in ASD-STE100 Simplified Technical English. It follows standard conventions (RFC 2119, ADRs, WCAG and others) and gives the reason for every decision. Saves to `.specs/proposals/`. |
 | [design-ideas](design-ideas/SKILL.md) | Finds design inspiration on Dribbble, Behance, Awwwards and real shipped apps, checks Apple HIG, Material and WCAG, then compares the options and recommends one with concrete specs. |
 | [plan-d](plan-d/SKILL.md) | Triggers whenever the AI makes a plan. Writes it in a fixed OpenSpec-style format (What, Why, Background, Requirements with scenarios, Design, Tasks, Verification) and saves it to `.specs/YYYY-MM-DD-name.md`. |
+| [user-guide-generator](user-guide-generator/SKILL.md) | Writes task-based user guides for every frontend app in a repo, greenfield or legacy. Detects your docs standard or proposes one (Diátaxis plus GOV.UK, Google or Microsoft style), lets you choose a `/docs` route in each app or one central docs site, and adds rules to `CLAUDE.md`, `AGENTS.md`, other AI rule files, the PR template and optionally CI so every feature ships with its docs. Has Update and Audit modes for later changes. |
 
 ## Install
 
