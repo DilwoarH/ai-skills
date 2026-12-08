@@ -1,6 +1,6 @@
 ---
 name: plan-d
-description: Use whenever you are asked to create, write, update or present a plan - plan mode, "make a plan", "plan this out", "how would you build X", a spec, RFC, design doc or implementation proposal. Every plan MUST use this exact structure (What, Why, Background first) and be saved in .specs/ at the git root. Do not use any other plan format.
+description: Use whenever you are asked to create, write, update or present a plan - plan mode, "make a plan", "plan this out", "how would you build X", a spec, RFC, design doc or implementation proposal. Every plan MUST use this exact structure (What, Why, Background first) and be saved in .specs/ at the git root. Do not use any other plan format. To decide what a product feature is and whether to build it (not how), use product-d first.
 ---
 
 # plan-d

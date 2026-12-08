@@ -1,6 +1,6 @@
 ---
 name: byd
-description: Build Your Dreams. Use when the user types /byd, says "build your dreams", or has an idea, dream or rough concept they want to turn into a proposal ("I have an idea for...", "help me spec this out", "turn this into a proposal", "what would it take to build X"). Interviews the user with focused questions until the idea is fully clear, then writes a ready-to-propose specification in ASD-STE100 Simplified Technical English that follows established conventions and explains the reason for every decision. Use it while the idea is still vague. When the user already knows what to build and wants an implementation plan, use plan-d instead.
+description: Build Your Dreams. Use when the user types /byd, says "build your dreams", or has an idea, dream or rough concept they want to turn into a proposal ("I have an idea for...", "help me spec this out", "turn this into a proposal", "what would it take to build X"). Interviews the user with focused questions until the idea is fully clear, then writes a ready-to-propose specification in ASD-STE100 Simplified Technical English that follows established conventions and explains the reason for every decision. Use it while the idea is still vague. When the user already knows what to build and wants an implementation plan, use plan-d instead. For a decision about one feature of an existing product, use product-d.
 ---
 
 # byd - Build Your Dreams
