@@ -70,11 +70,24 @@ Rules for a finding:
 - **Confirm it.** Point to the file and line. Show the vulnerable code (a few lines) and explain how an attacker
   reaches it. If you are not sure it can be exploited, still log it, but set **Confidence: Possible** and say
   what would confirm it.
+- **Show the attack path in pseudocode.** Every finding has a **How it could be exploited** section: about 3 to
+  10 numbered steps in a `text` block, starting with an `Attacker:` line (anonymous, signed-in user, admin,
+  internal), then the entry point, the input they control, the vulnerable line it reaches (`file:line`) and what
+  they get. Its purpose is to let the auditor and the developer see how the attack could happen.
+  - Pseudocode only. Write attacker input as placeholders (`<another customer's invoice ID>`,
+    `<input that closes the quote and adds a condition>`). Never write runnable code, real payload strings,
+    shell or `curl` commands, real hostnames, credentials or secret values.
+  - Mark any step you could not prove with `(unconfirmed)`. This is how a **Possible** finding shows what is
+    still unknown.
+  - When there are no real attack steps (a missing header, a vulnerable dependency that nothing calls, most Info
+    findings), write one line instead: `Not applicable - <reason>`.
+  - Reuse these steps in **How to check the fix**, expecting the attack to fail.
 - **One root cause per finding.** If the same bug appears in 12 routes, log one finding and list all 12
   locations.
 - **Never copy secret values** into `.audit/`. Write the file, line and type of secret, and mask the value
   (`sk_live_****9f2a`).
-- **Do not run exploits** against live systems, and do not change application code during the audit. The audit
+- **Do not run exploits** against live systems, and do not change application code during the audit. The
+  attack-path pseudocode is written down, never run. The audit
   is read-only except for `.audit/`.
 - Rate severity with [references/severity.md](references/severity.md). Write one sentence on why.
 
@@ -99,6 +112,8 @@ All output goes in `.audit/` at the project root:
 - Use [templates/finding.md](templates/finding.md) exactly. The **Summary** is 2 to 4 sentences in plain English
   with no jargon: what is wrong, what an attacker could do, and who is affected. A non-technical reader must
   understand it.
+- Every finding has a **How it could be exploited** section (pseudocode steps, or `Not applicable - <reason>`).
+  See the rules in Phase 3.
 - Use today's date from the system (`date +%F`), not a guess.
 
 ### Index
@@ -127,6 +142,8 @@ When `.audit/` already exists:
    add a History line "Still open" with today's date.
 2. Do not log a new finding for a problem that already has one. Add new locations to the existing finding instead.
 3. Never delete a finding file. The log is a record.
+4. If an Open finding you update has no **How it could be exploited** section (it was logged before the section
+   existed), add one.
 
 ### Run report
 

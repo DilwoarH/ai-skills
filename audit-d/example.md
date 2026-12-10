@@ -36,6 +36,20 @@ router.get("/invoices/:id", requireLogin, async (req, res) => {
 **Why this severity:** Impact High because it exposes personal and financial data of every customer.
 Likelihood High because any free account can do it from a browser.
 
+## How it could be exploited
+
+```text
+Attacker: any signed-in user (a free account is enough)
+
+1. sign up and sign in as user A
+2. open one of A's own invoices → URL is /invoices/<A's invoice ID>
+3. change the ID in the URL to <a nearby number>
+4. requireLogin passes, then the app loads the invoice by ID only, with no owner check   (src/routes/invoices.ts:42)
+5. → app returns user B's invoice: name, address, items bought
+6. repeat step 3 for each number from 1 upwards → every customer's invoices
+7. same steps on /invoices/<ID>/pdf → PDF copies   (src/routes/invoices.ts:71)
+```
+
 ## How to fix
 
 Load the invoice by both its ID and the signed-in user's ID, and return 404 when it does not match (404, not 403,
@@ -50,7 +64,8 @@ if (!invoice) return res.sendStatus(404);
 
 Consider random IDs (UUIDs) as an extra layer, but the owner check is the fix.
 
-**How to check the fix:** add a test that signs in as user A, requests an invoice of user B, and expects 404.
+**How to check the fix:** add a test that follows steps 1 to 4 of the walk-through (sign in as user A, request
+an invoice of user B) on both routes, and expects 404.
 
 ## References
 
