@@ -7,6 +7,13 @@ Owner: Jane Smith
 
 Date: 2026-11-30
 
+## TL;DR
+
+- Add a `--version` / `-V` flag that prints `notes <version>` and exits.
+- List the flag in `notes --help`.
+- Add tests for both flags and the help text.
+- Mention the flag in the README.
+
 ## What
 
 Add a `--version` (and `-V`) flag to the `notes` CLI that prints the installed version and exits.

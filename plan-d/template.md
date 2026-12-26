@@ -7,6 +7,10 @@ Owner: <name>
 
 Date: <YYYY-MM-DD>
 
+## TL;DR
+
+- <one short line per thing that is going to happen>
+
 ## What
 
 What will this do?
